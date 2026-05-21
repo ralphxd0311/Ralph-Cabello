@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Ralph Cabello | Let's Work Together</title>
+  <meta name="description" content="Get in touch with Ralph Cabello to discuss your web development project. Based in Balayan, Batangas. Available for remote projects nationwide.">
+  <meta name="theme-color" content="#080c14">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================================================================
+       STICKY NAVIGATION
+  ================================================================ -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-brand" aria-label="Ralph Cabello — Home">
+          Ralph<span>.</span>Cabello
+        </a>
+        <ul class="nav-links" aria-label="Site pages">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-cta">
+          <button class="btn-resume" aria-label="View my resume">My Resume</button>
+          <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNav">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <nav class="nav-mobile" id="mobileNav" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </nav>
+
+
+  <!-- ================================================================
+       PAGE HEADER
+  ================================================================ -->
+  <header class="page-header" aria-labelledby="contact-page-heading">
+    <div class="container">
+      <span class="section-label">Get In Touch</span>
+      <h1 class="fade-in" id="contact-page-heading">Let&rsquo;s Work Together</h1>
+      <p class="fade-in fade-in-delay-1">
+        Have a project in mind? I&rsquo;d love to hear about it. Fill out the form
+        and I&rsquo;ll get back to you as soon as possible.
+      </p>
+    </div>
+  </header>
+
+
+  <!-- ================================================================
+       CONTACT SECTION
+  ================================================================ -->
+  <section class="contact-section" style="background: var(--bg-primary);" aria-label="Contact form and information">
+    <div class="container">
+      <div class="contact-layout">
+
+
+        <!-- ── Contact Form ── -->
+        <div class="contact-form-wrap fade-in">
+          <h2>Send a Message</h2>
+          <p>
+            Tell me about your project — what you need, your timeline, and your budget.
+            I typically respond within 24 hours.
+          </p>
+
+          <!--
+            Wire up to Formspree (https://formspree.io) or a PHP mailer for actual email delivery.
+            Example Formspree setup:
+              <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            Example PHP setup:
+              <form id="contactForm" action="mailer.php" method="POST">
+          -->
+          <form id="contactForm" novalidate aria-label="Contact form">
+
+            <div class="form-row">
+
+              <div class="form-group">
+                <label for="name">
+                  Full Name <span aria-hidden="true" style="color:#ff4757">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Juan dela Cruz"
+                  autocomplete="name"
+                  required
+                  aria-required="true"
+                  aria-describedby="nameError"
+                >
+                <span class="form-error" id="nameError" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">
+                  Email Address <span aria-hidden="true" style="color:#ff4757">*</span>
+                </label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="juan@example.com"
+                  autocomplete="email"
+                  required
+                  aria-required="true"
+                  aria-describedby="emailError"
+                >
+                <span class="form-error" id="emailError" role="alert" aria-live="polite"></span>
+              </div>
+
+            </div>
+
+            <div class="form-group">
+              <label for="subject">
+                Subject <span aria-hidden="true" style="color:#ff4757">*</span>
+              </label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="e.g. School website project"
+                required
+                aria-required="true"
+                aria-describedby="subjectError"
+              >
+              <span class="form-error" id="subjectError" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">
+                Message <span aria-hidden="true" style="color:#ff4757">*</span>
+              </label>
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Tell me about your project — what you need, your timeline, any specific features you have in mind..."
+                required
+                aria-required="true"
+                aria-describedby="messageError"
+              ></textarea>
+              <span class="form-error" id="messageError" role="alert" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-send">
+              Send Message &#8594;
+            </button>
+
+          </form>
+
+          <!-- Shown after successful form submission -->
+          <div id="formSuccess" class="form-success" role="status" aria-live="polite">
+            &#10003; Message sent successfully!<br>
+            I&rsquo;ll get back to you within 24 hours.
+          </div>
+        </div>
+
+
+        <!-- ── Direct Contact Info ── -->
+        <aside class="contact-info-panel fade-in fade-in-delay-2" aria-label="Direct contact information">
+          <h3>Direct Contact</h3>
+          <p>Prefer to reach out directly? Here&rsquo;s where to find me.</p>
+
+          <a href="mailto:ralphcabello000@gmail.com" class="contact-item" aria-label="Send email to ralphcabello000@gmail.com">
+            <span class="contact-item-icon" aria-hidden="true">&#128231;</span>
+            <div>
+              <span class="contact-item-label">Email</span>
+              <span class="contact-item-value">ralphcabello000@gmail.com</span>
+            </div>
+          </a>
+
+          <a href="tel:+639938412809" class="contact-item" aria-label="Call or SMS 0993 841 2809">
+            <span class="contact-item-icon" aria-hidden="true">&#128241;</span>
+            <div>
+              <span class="contact-item-label">Phone / SMS</span>
+              <span class="contact-item-value">0993 841 2809</span>
+            </div>
+          </a>
+
+          <a href="https://github.com/ralphxd0311" target="_blank" rel="noopener noreferrer" class="contact-item" aria-label="GitHub profile — ralphxd0311">
+            <span class="contact-item-icon" aria-hidden="true">&#128025;</span>
+            <div>
+              <span class="contact-item-label">GitHub</span>
+              <span class="contact-item-value">github.com/ralphxd0311</span>
+            </div>
+          </a>
+
+          <div class="contact-note">
+            <p>
+              <strong>Based in Balayan, Batangas.</strong><br>
+              Available for remote projects nationwide and local
+              projects in Batangas province.
+            </p>
+          </div>
+        </aside>
+
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+       FOOTER
+  ================================================================ -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <p class="footer-copy">&copy; 2026 Ralph Cabello. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="https://github.com/ralphxd0311" target="_blank" rel="noopener noreferrer" aria-label="GitHub — ralphxd0311">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+            </svg>
+            GitHub
+          </a>
+          <a href="mailto:ralphcabello000@gmail.com" aria-label="Email Ralph Cabello">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+            Email
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
