@@ -672,9 +672,17 @@ section { padding-block: 96px; }
 }
 
 .service-icon {
-  font-size: 2.1rem;
-  margin-bottom: 1.1rem;
-  display: block;
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  background: rgba(0, 212, 255, 0.07);
+  border: 1px solid rgba(0, 212, 255, 0.16);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  margin-bottom: 1.3rem;
+  flex-shrink: 0;
 }
 
 .service-card h3 {
@@ -740,6 +748,97 @@ section { padding-block: 96px; }
   font-size: 0.83rem;
   font-weight: 600;
   color: var(--accent);
+}
+
+/* ================================================================
+   CONTACT — DIRECT (home page, no form)
+================================================================ */
+.contact-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.contact-header .section-sub {
+  max-width: 500px;
+  margin-inline: auto;
+  margin-bottom: 0;
+}
+
+.contact-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  margin-bottom: 1.75rem;
+}
+
+.contact-card-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.8rem;
+  padding: 2rem 1.5rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: inherit;
+  text-decoration: none;
+  transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+}
+
+.contact-card-link:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-glow), var(--shadow-card);
+}
+
+.contact-card-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background: rgba(0, 212, 255, 0.07);
+  border: 1px solid rgba(0, 212, 255, 0.16);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.contact-card-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+
+.contact-card-value {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  word-break: break-all;
+}
+
+.contact-avail {
+  text-align: center;
+  padding: 1.4rem 2rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  max-width: 560px;
+  margin-inline: auto;
+}
+
+.contact-avail p {
+  font-size: 0.87rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+.contact-avail strong {
+  color: var(--text-primary);
+  font-weight: 600;
 }
 
 /* ================================================================
@@ -857,7 +956,8 @@ footer {
   box-shadow: var(--shadow-glow);
 }
 
-.about-text h1 {
+.about-text h1,
+.about-text h2 {
   font-size: clamp(1.7rem, 3.5vw, 2.3rem);
   font-weight: 800;
   letter-spacing: -0.025em;
@@ -1058,7 +1158,7 @@ footer {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.6rem;
+  color: var(--accent);
   flex-shrink: 0;
 }
 
@@ -1357,7 +1457,12 @@ footer {
 }
 
 .contact-item-icon {
-  font-size: 1.3rem;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
   flex-shrink: 0;
 }
 
@@ -1485,6 +1590,7 @@ footer {
   .testimonials-grid  { grid-template-columns: 1fr; }
   .projects-grid      { grid-template-columns: 1fr; }
   .contact-layout     { grid-template-columns: 1fr; }
+  .contact-cards-grid { grid-template-columns: 1fr; }
   .certs-grid         { grid-template-columns: 1fr; }
 
   .about-intro-grid {

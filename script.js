@@ -9,12 +9,34 @@
 ================================================================ */
 (function setActiveNav() {
   const page = window.location.pathname.split('/').pop() || 'index.html';
-  document.querySelectorAll('.nav-links a, .nav-mobile a').forEach(link => {
-    const href = link.getAttribute('href');
-    if (href === page || (page === '' && href === 'index.html')) {
-      link.classList.add('active');
-    }
-  });
+  const links = document.querySelectorAll('.nav-links a, .nav-mobile a');
+
+  if (page === 'index.html' || page === '') {
+    // Single-page: highlight "Home" by default, track sections on scroll
+    links.forEach(link => {
+      if (link.getAttribute('href') === '#hero') link.classList.add('active');
+    });
+
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        links.forEach(l => l.classList.remove('active'));
+        links.forEach(l => {
+          if (l.getAttribute('href') === '#' + entry.target.id) l.classList.add('active');
+        });
+      });
+    }, { rootMargin: '-20% 0px -70% 0px', threshold: 0 });
+
+    ['hero', 'about', 'projects', 'contact'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) obs.observe(el);
+    });
+  } else {
+    links.forEach(link => {
+      const href = link.getAttribute('href');
+      if (href === page) link.classList.add('active');
+    });
+  }
 })();
 
 /* ================================================================

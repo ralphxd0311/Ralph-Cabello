@@ -7,7 +7,6 @@
   <meta name="description" content="Freelance web developer based in Batangas, Philippines. Ralph Cabello builds custom websites for businesses, schools, and organizations — from requirements to deployment.">
   <meta name="theme-color" content="#080c14">
 
-  <!-- Preconnect for Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -23,38 +22,32 @@
     <div class="container">
       <div class="nav-inner">
 
-        <!-- Brand / Logo -->
         <a href="index.html" class="nav-brand" aria-label="Ralph Cabello — Home">
           Ralph<span>.</span>Cabello
         </a>
 
-        <!-- Desktop Links -->
         <ul class="nav-links" aria-label="Site pages">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
 
-        <!-- CTA + Hamburger -->
         <div class="nav-cta">
           <button class="btn-resume" aria-label="View my resume">My Resume</button>
           <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNav">
-            <span></span>
-            <span></span>
-            <span></span>
+            <span></span><span></span><span></span>
           </button>
         </div>
 
       </div>
     </div>
 
-    <!-- Mobile Dropdown -->
     <nav class="nav-mobile" id="mobileNav" aria-label="Mobile navigation">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="projects.html">Projects</a>
-      <a href="contact.html">Contact</a>
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
     </nav>
   </nav>
 
@@ -62,36 +55,33 @@
   <!-- ================================================================
        HERO
   ================================================================ -->
-  <section class="hero" aria-label="Introduction">
-    <!-- Particle animation canvas -->
+  <section class="hero" id="hero" aria-label="Introduction">
     <canvas id="particles-canvas" aria-hidden="true"></canvas>
 
     <div class="container">
       <div class="hero-inner">
 
-        <!-- Text content -->
         <div class="hero-content">
           <div class="hero-badge">Available for new projects</div>
 
           <h1 class="hero-title">
             Hi, I'm Ralph —<br>
-            <span class="line-accent">I Build Websites</span><br>
-            That Work.
+            <span class="line-accent">One Developer,</span><br>
+            Your Entire Website.
           </h1>
 
           <p class="hero-sub">
             Freelance Web Developer based in Batangas, Philippines.
-            I help businesses, schools, and organizations establish
-            a strong online presence.
+            I help businesses, schools, and organizations build a strong
+            online presence — from the first conversation to the final deployment.
           </p>
 
           <div class="hero-buttons">
-            <a href="projects.html" class="btn btn-primary">View My Work &#8594;</a>
-            <a href="contact.html" class="btn btn-outline">Get In Touch</a>
+            <a href="#projects" class="btn btn-primary">View My Work &#8594;</a>
+            <a href="#contact" class="btn btn-outline">Get In Touch</a>
           </div>
         </div>
 
-        <!-- Avatar / Profile photo -->
         <div class="hero-avatar-wrap">
           <img src="assets/profile.jpg" alt="Ralph Cabello" class="hero-avatar">
         </div>
@@ -117,19 +107,35 @@
       <div class="services-grid">
 
         <div class="service-card fade-in">
-          <span class="service-icon">&#127760;</span>
+          <div class="service-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2"/>
+              <line x1="8" y1="21" x2="16" y2="21"/>
+              <line x1="12" y1="17" x2="12" y2="21"/>
+            </svg>
+          </div>
           <h3>Website Development</h3>
           <p>Custom websites built from scratch using HTML, CSS, JavaScript, PHP, and MySQL — designed around your specific goals and audience.</p>
         </div>
 
         <div class="service-card fade-in fade-in-delay-1">
-          <span class="service-icon">&#128241;</span>
+          <div class="service-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="5" y="2" width="14" height="20" rx="2"/>
+              <line x1="12" y1="18" x2="12.01" y2="18" stroke-width="2.5"/>
+            </svg>
+          </div>
           <h3>Responsive Design</h3>
           <p>Sites that look and work great on every device — desktop, tablet, and mobile. Every screen size is accounted for, no compromises.</p>
         </div>
 
         <div class="service-card fade-in fade-in-delay-2">
-          <span class="service-icon">&#128296;</span>
+          <div class="service-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="3"/>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+            </svg>
+          </div>
           <h3>Maintenance &amp; Support</h3>
           <p>Ongoing help with updates, bug fixes, and improvements after launch. I'm available to make sure everything keeps running smoothly.</p>
         </div>
@@ -140,34 +146,328 @@
 
 
   <!-- ================================================================
-       TESTIMONIALS
+       ABOUT
   ================================================================ -->
-  <section class="testimonials" aria-labelledby="testimonials-heading">
+  <section class="about-intro" id="about" style="padding-top: 96px; padding-bottom: 96px; background: var(--bg-secondary);" aria-labelledby="about-heading">
     <div class="container">
+      <div class="about-intro-grid">
 
-      <span class="section-label fade-in">What Clients Say</span>
-      <h2 class="section-title fade-in" id="testimonials-heading">Testimonials</h2>
+        <img src="assets/profile.jpg" alt="Ralph Cabello" class="about-avatar fade-in">
 
-      <!-- Replace with real client quotes when available -->
-      <div class="testimonials-grid">
+        <div class="about-text">
+          <span class="section-label fade-in">About Me</span>
+          <h2 class="fade-in" id="about-heading">
+            Web Developer.<br>
+            Full Lifecycle.<br>
+            Real Results.
+          </h2>
 
-        <div class="testimonial-card fade-in">
-          <p class="testimonial-text">
-            "Ralph delivered our school website on time and communicated clearly
-            throughout the whole project. He made the process easy and stress-free."
+          <p class="fade-in fade-in-delay-1">
+            I'm Ralph Reynel E. Cabello — a Computer Science graduate (Class of 2026,
+            Immaculate Concepcion College of Balayan Inc.) and a practicing web developer
+            with real client projects delivered. Based in Balayan, Batangas, I've independently
+            built and deployed four websites for clients that include a therapy school, a local
+            business, an educational institution, and my own personal brand.
           </p>
-          <span class="testimonial-author">&#8212; School Client, Batangas</span>
-        </div>
 
-        <div class="testimonial-card fade-in fade-in-delay-1">
-          <p class="testimonial-text">
-            "He understood exactly what we needed and built it without issues.
-            Very reliable — we knew we could count on him from day one."
+          <p class="fade-in fade-in-delay-2">
+            What sets me apart isn't just technical skill — it's ownership. I handle everything:
+            gathering requirements, designing the solution, writing the code, and pushing it live.
+            My clients don't manage a team; they work with one reliable developer who sees the
+            project through from the first conversation to the final deployment.
           </p>
-          <span class="testimonial-author">&#8212; Business Client, Batangas</span>
+
+          <p class="fade-in fade-in-delay-3">
+            I believe good communication is just as important as clean code. I keep clients
+            informed, I deliver on time, and I make sure what gets built is actually what was
+            needed. If you're looking for someone you can trust with your online presence —
+            let's talk.
+          </p>
         </div>
 
       </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+       SKILLS
+  ================================================================ -->
+  <section class="skills" aria-labelledby="skills-heading">
+    <div class="container">
+
+      <span class="section-label fade-in">Technical Toolkit</span>
+      <h2 class="section-title fade-in" id="skills-heading">Skills &amp; Technologies</h2>
+
+      <div class="skills-groups">
+
+        <div class="fade-in">
+          <div class="skills-group">
+            <h3>Tech Stack</h3>
+            <div class="skills-tags">
+              <span class="skill-tag tech">HTML5</span>
+              <span class="skill-tag tech">CSS3</span>
+              <span class="skill-tag tech">JavaScript</span>
+              <span class="skill-tag tech">PHP</span>
+              <span class="skill-tag tech">MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="fade-in fade-in-delay-1">
+          <div class="skills-group">
+            <h3>Soft Skills</h3>
+            <div class="skills-tags">
+              <span class="skill-tag">Problem-Solving</span>
+              <span class="skill-tag">Time Management</span>
+              <span class="skill-tag">Client Communication</span>
+              <span class="skill-tag">Independent Work</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+       EXPERIENCE
+  ================================================================ -->
+  <section class="experience" aria-labelledby="experience-heading">
+    <div class="container">
+
+      <span class="section-label fade-in">Background</span>
+      <h2 class="section-title fade-in" id="experience-heading">Work Experience</h2>
+
+      <div class="timeline">
+
+        <div class="timeline-item fade-in">
+          <div class="timeline-period">Dec 2025 &ndash; Mar 2026</div>
+          <div class="timeline-role">Web Development Intern</div>
+          <div class="timeline-company">Batangas 1 Electric Cooperative</div>
+          <ul class="timeline-bullets">
+            <li>Built and maintained internal web tools using HTML, CSS, JavaScript, PHP, and MySQL</li>
+            <li>Assisted with debugging, system design, and deployment of internal tools</li>
+            <li>Gained hands-on experience collaborating in a professional IT environment</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item fade-in fade-in-delay-1">
+          <div class="timeline-period">2024 &ndash; Present</div>
+          <div class="timeline-role">Freelance Web Developer</div>
+          <div class="timeline-company">Self-Employed</div>
+          <ul class="timeline-bullets">
+            <li>Delivered 4 client projects independently — therapy school, business, academic institution, and personal portfolio</li>
+            <li>Handled the full project lifecycle: requirements gathering, design, development, and deployment</li>
+            <li>Built an alumni platform currently used by 300+ registered members</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+       CERTIFICATIONS
+  ================================================================ -->
+  <section class="certifications" aria-labelledby="certs-heading">
+    <div class="container">
+
+      <span class="section-label fade-in">Credentials</span>
+      <h2 class="section-title fade-in" id="certs-heading">Certifications</h2>
+
+      <div class="certs-grid">
+
+        <div class="cert-card fade-in">
+          <div class="cert-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M1 6l11 6 11-6"/>
+              <path d="M1 12l11 6 11-6"/>
+            </svg>
+          </div>
+          <div class="cert-info">
+            <h4>CISCO Emerging Networking Technologies</h4>
+            <p>April 2025</p>
+          </div>
+        </div>
+
+        <div class="cert-card fade-in fade-in-delay-1">
+          <div class="cert-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="7" width="20" height="14" rx="2"/>
+              <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
+            </svg>
+          </div>
+          <div class="cert-info">
+            <h4>ECOTEQ Business Solution Inc.</h4>
+            <p>March 2025</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+       PROJECTS
+  ================================================================ -->
+  <section class="projects-section" id="projects" style="background: var(--bg-primary);" aria-labelledby="projects-heading">
+    <div class="container">
+
+      <span class="section-label fade-in">Portfolio</span>
+      <h2 class="section-title fade-in" id="projects-heading">My Work</h2>
+      <p class="section-sub fade-in">A selection of real projects I've built for clients and institutions.</p>
+
+      <div class="projects-grid">
+
+        <article class="project-card fade-in" aria-label="Therapy School Website project">
+          <img src="assets/screenshots/therapy-school.png" alt="Therapy School Website screenshot" class="project-screenshot">
+          <div class="project-body">
+            <div class="project-year">2026</div>
+            <h3 class="project-title">Therapy School Website</h3>
+            <p class="project-desc">
+              Official website for a therapy school, designed to be clean and accessible
+              for parents, students, and staff. Focused on clarity and ease of navigation.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+              <span class="project-tag">JavaScript</span>
+              <span class="project-tag">PHP</span>
+              <span class="project-tag">MySQL</span>
+            </div>
+            <a href="https://mb-therapy-center.vercel.app/" class="btn-view-project" target="_blank" rel="noopener noreferrer">
+              View Project &#8594;
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card fade-in fade-in-delay-1" aria-label="Business Profile Site project">
+          <img src="assets/screenshots/business.png" alt="Business Profile Site screenshot" class="project-screenshot">
+          <div class="project-body">
+            <div class="project-year">2026</div>
+            <h3 class="project-title">Business Profile Site</h3>
+            <p class="project-desc">
+              Professional profile website for a local business client, built to establish
+              their online presence and make it easy for customers to get in touch.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+              <span class="project-tag">JavaScript</span>
+            </div>
+            <a href="https://habitat-custom-interiors.vercel.app/" class="btn-view-project" target="_blank" rel="noopener noreferrer">
+              View Project &#8594;
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card fade-in" aria-label="Alumni Web Application project">
+          <img src="assets/screenshots/alumni-website.png" alt="Alumni Web Application screenshot" class="project-screenshot">
+          <div class="project-body">
+            <div class="project-year">2025 &ndash; 2026</div>
+            <h3 class="project-title">Alumni Web Application</h3>
+            <p class="project-desc">
+              Full-stack alumni platform for Immaculate Concepcion College of Balayan Inc.
+              Features alumni registration, profile management, and a searchable directory.
+              Currently used by 300+ registered alumni.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+              <span class="project-tag">JavaScript</span>
+              <span class="project-tag">PHP</span>
+              <span class="project-tag">MySQL</span>
+            </div>
+            <a href="https://iccbialumni.space" class="btn-view-project" target="_blank" rel="noopener noreferrer">
+              View Project &#8594;
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card fade-in fade-in-delay-1" aria-label="Personal Portfolio project">
+          <img src="assets/screenshots/profile.png" alt="Personal Portfolio screenshot" class="project-screenshot">
+          <div class="project-body">
+            <div class="project-year">2026</div>
+            <h3 class="project-title">Personal Portfolio</h3>
+            <p class="project-desc">
+              Ralph's own developer portfolio — the site you're on right now. Designed
+              to showcase real work, build client confidence, and provide a clear path
+              to get in touch.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+              <span class="project-tag">JavaScript</span>
+            </div>
+            <a href="#hero" class="btn-view-project">You're Here &#8594;</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+       CONTACT
+  ================================================================ -->
+  <section class="contact-section" id="contact" style="background: var(--bg-secondary);" aria-labelledby="contact-heading">
+    <div class="container">
+
+      <div class="contact-header">
+        <span class="section-label fade-in">Get In Touch</span>
+        <h2 class="section-title fade-in" id="contact-heading">Ready to Start a Project?</h2>
+        <p class="section-sub fade-in">
+          Have something in mind? Reach out directly — I typically respond within 24 hours.
+        </p>
+      </div>
+
+      <div class="contact-cards-grid">
+
+        <a href="mailto:ralphcabello000@gmail.com" class="contact-card-link fade-in" aria-label="Send email to ralphcabello000@gmail.com">
+          <div class="contact-card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <span class="contact-card-label">Email</span>
+          <span class="contact-card-value">ralphcabello000@gmail.com</span>
+        </a>
+
+        <a href="tel:+639938412809" class="contact-card-link fade-in fade-in-delay-1" aria-label="Call or SMS 0993 841 2809">
+          <div class="contact-card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.29 6.29l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 17z"/>
+            </svg>
+          </div>
+          <span class="contact-card-label">Phone / SMS</span>
+          <span class="contact-card-value">0993 841 2809</span>
+        </a>
+
+        <a href="https://github.com/ralphxd0311" class="contact-card-link fade-in fade-in-delay-2" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile — ralphxd0311">
+          <div class="contact-card-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+            </svg>
+          </div>
+          <span class="contact-card-label">GitHub</span>
+          <span class="contact-card-value">github.com/ralphxd0311</span>
+        </a>
+
+      </div>
+
+      <div class="contact-avail fade-in">
+        <p>
+          <strong>Based in Balayan, Batangas.</strong>
+          Available for remote projects nationwide and local projects in Batangas province.
+        </p>
+      </div>
+
     </div>
   </section>
 
@@ -182,7 +482,6 @@
         <div class="footer-links">
 
           <a href="https://github.com/ralphxd0311" target="_blank" rel="noopener noreferrer" aria-label="GitHub — ralphxd0311">
-            <!-- GitHub icon -->
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
             </svg>
@@ -190,7 +489,6 @@
           </a>
 
           <a href="mailto:ralphcabello000@gmail.com" aria-label="Email Ralph Cabello">
-            <!-- Email icon -->
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
               <polyline points="22,6 12,13 2,6"/>
